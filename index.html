@@ -1,0 +1,348 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <!-- Primary Meta Tags -->
+    <title>#IAPour1000Burkinabe - Formation IA pour 1000 Burkinabè</title>
+    <meta name="title" content="#IAPour1000Burkinabe - Formation IA pour 1000 Burkinabè">
+    <meta name="description" content="Initiative pour former 1000 citoyens burkinabè aux bases de l'intelligence artificielle. Rejoignez nos sessions de formation gratuites.">
+    <meta name="keywords" content="IA, Intelligence Artificielle, Burkina Faso, Formation, Éducation, Technologie">
+    <meta name="author" content="#IAPour1000Burkinabe">
+    
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://iapour1000burkinabe.org/">
+    <meta property="og:title" content="#IAPour1000Burkinabe - Formation IA">
+    <meta property="og:description" content="Former 1000 Burkinabè à l'Intelligence Artificielle">
+    <meta property="og:image" content="https://iapour1000burkinabe.org/images/og-image.jpg">
+    
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:url" content="https://iapour1000burkinabe.org/">
+    <meta property="twitter:title" content="#IAPour1000Burkinabe - Formation IA">
+    <meta property="twitter:description" content="Former 1000 Burkinabè à l'Intelligence Artificielle">
+    <meta property="twitter:image" content="https://iapour1000burkinabe.org/images/twitter-image.jpg">
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/x-icon" href="favicon.ico">
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&family=Open+Sans:wght@300;400;600&family=Ubuntu:wght@300;400;500;700&display=swap" rel="stylesheet">
+    
+    <!-- Stylesheets -->
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="css/components.css">
+    <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="main-navigation" id="mainNav">
+        <div class="nav-container">
+            <div class="logo">
+                <h1>#IAPour1000Burkinabe</h1>
+            </div>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="#home" class="nav-link">Accueil</a></li>
+                <li><a href="#training" class="nav-link">Formation</a></li>
+                <li><a href="#progress" class="nav-link">Progrès</a></li>
+                <li><a href="#videos" class="nav-link">Vidéos</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+            <div class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <div class="hero-text">
+                <h1>Former 1000 Burkinabè à l'Intelligence Artificielle</h1>
+                <p class="mission-statement">
+                    Notre mission est de démocratiser l'accès à l'IA en formant 1000 citoyens 
+                    burkinabè aux bases de l'intelligence artificielle pour construire un 
+                    avenir numérique inclusif et prospère.
+                </p>
+                <div class="cta-buttons">
+                    <a href="#training" class="btn-primary">Rejoindre une Formation</a>
+                    <a href="#videos" class="btn-secondary">Voir les Vidéos</a>
+                </div>
+            </div>
+            <div class="hero-visual">
+                <div class="progress-preview">
+                    <span class="progress-number" id="heroProgressNumber">350</span>
+                    <span class="progress-total">/1000</span>
+                    <p>Formés à ce jour</p>
+                </div>
+            </div>
+        </div>
+        <div class="hero-pattern"></div>
+    </section>
+
+    <!-- Progress Section -->
+    <section id="progress" class="progress-section">
+        <div class="container">
+            <h2>Notre Progression</h2>
+            <div class="progress-dashboard">
+                <div class="main-counter">
+                    <div class="counter-display">
+                        <span class="current-count" id="currentCount">350</span>
+                        <span class="total-count">/1000</span>
+                    </div>
+                    <p class="counter-label">Burkinabè Formés</p>
+                </div>
+                
+                <div class="progress-bar-container">
+                    <div class="progress-bar">
+                        <div class="progress-fill" id="progressFill" data-progress="35"></div>
+                    </div>
+                    <span class="progress-percentage" id="progressPercentage">35%</span>
+                </div>
+                
+                <div class="stats-grid">
+                    <div class="stat-item">
+                        <span class="stat-number" id="sessionsCompleted">24</span>
+                        <span class="stat-label">Sessions Complétées</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number" id="averageAttendance">15</span>
+                        <span class="stat-label">Participants Moyens</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number" id="completionRate">92%</span>
+                        <span class="stat-label">Taux de Completion</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Training Sessions Section -->
+    <section id="training" class="training-section">
+        <div class="container">
+            <h2>Prochaines Sessions de Formation</h2>
+            
+            <div class="training-content">
+                <div class="calendar-container">
+                    <div class="calendar-header">
+                        <button class="prev-month" id="prevMonth">&lt;</button>
+                        <h3 class="current-month" id="currentMonth">Janvier 2025</h3>
+                        <button class="next-month" id="nextMonth">&gt;</button>
+                    </div>
+                    <div class="calendar-grid" id="calendarGrid">
+                        <!-- Calendar days generated by JavaScript -->
+                    </div>
+                    <div class="session-details" id="sessionDetails">
+                        <h4>Détails de la Session</h4>
+                        <div class="session-info">
+                            <p><strong>Date:</strong> <span id="sessionDate">Sélectionnez une date</span></p>
+                            <p><strong>Heure:</strong> <span id="sessionTime">-</span></p>
+                            <p><strong>Sujet:</strong> <span id="sessionTopic">-</span></p>
+                            <p><strong>Durée:</strong> <span id="sessionDuration">-</span></p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="registration-container">
+                    <h3>Inscription à la Formation</h3>
+                    <div class="form-placeholder">
+                        <!-- Google Form embed placeholder -->
+                        <div class="form-notice">
+                            <h4>📝 Formulaire d'Inscription</h4>
+                            <p>Le formulaire Google Forms sera intégré ici. Pour l'instant, voici les instructions d'intégration :</p>
+                            <ol>
+                                <li>Créez un Google Form avec les champs requis</li>
+                                <li>Obtenez le code d'intégration iframe</li>
+                                <li>Remplacez cette section par le code iframe</li>
+                            </ol>
+                            <p><strong>Champs requis :</strong> Nom, Email, Téléphone, Ville, Niveau d'expérience, Session souhaitée</p>
+                        </div>
+                    </div>
+                    
+                    <div class="join-instructions">
+                        <h4>Instructions pour Rejoindre</h4>
+                        <ol>
+                            <li>Remplissez le formulaire d'inscription ci-dessus</li>
+                            <li>Vous recevrez un email de confirmation avec le lien Zoom</li>
+                            <li>Rejoignez la session 5 minutes avant l'heure</li>
+                            <li>Assurez-vous d'avoir une connexion internet stable</li>
+                        </ol>
+                        
+                        <div class="tech-requirements">
+                            <h5>Exigences Techniques</h5>
+                            <ul>
+                                <li>Ordinateur ou smartphone avec internet</li>
+                                <li>Application Zoom installée (recommandée)</li>
+                                <li>Microphone et caméra (optionnels)</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Videos Section -->
+    <section id="videos" class="videos-section">
+        <div class="container">
+            <h2>Sessions de Formation Passées</h2>
+            
+            <div class="video-filters">
+                <input type="text" placeholder="Rechercher une vidéo..." class="search-input" id="videoSearch">
+                <select class="topic-filter" id="topicFilter">
+                    <option value="">Tous les sujets</option>
+                    <option value="basics">Bases de l'IA</option>
+                    <option value="applications">Applications</option>
+                    <option value="ethics">Éthique</option>
+                    <option value="tools">Outils</option>
+                </select>
+                <select class="date-filter" id="dateFilter">
+                    <option value="">Toutes les dates</option>
+                    <option value="2025-01">Janvier 2025</option>
+                    <option value="2024-12">Décembre 2024</option>
+                    <option value="2024-11">Novembre 2024</option>
+                </select>
+            </div>
+            
+            <div class="videos-grid" id="videosGrid">
+                <!-- Video items will be generated by JavaScript -->
+            </div>
+            
+            <div class="load-more">
+                <button class="btn-secondary" id="loadMoreVideos">Charger Plus de Vidéos</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact-section">
+        <div class="container">
+            <h2>Contactez-Nous</h2>
+            
+            <div class="contact-content">
+                <div class="contact-form-container">
+                    <form class="contact-form" id="contactForm">
+                        <div class="form-group">
+                            <label for="name">Nom Complet *</label>
+                            <input type="text" id="name" name="name" required>
+                            <span class="error-message" id="nameError"></span>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="email">Email *</label>
+                            <input type="email" id="email" name="email" required>
+                            <span class="error-message" id="emailError"></span>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="phone">Téléphone</label>
+                            <input type="tel" id="phone" name="phone">
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="inquiry-type">Type de Demande *</label>
+                            <select id="inquiry-type" name="inquiryType" required>
+                                <option value="">Sélectionnez...</option>
+                                <option value="training">Organiser une session</option>
+                                <option value="partnership">Partenariat</option>
+                                <option value="support">Support technique</option>
+                                <option value="media">Demande média</option>
+                                <option value="other">Autre</option>
+                            </select>
+                            <span class="error-message" id="inquiryTypeError"></span>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="message">Message *</label>
+                            <textarea id="message" name="message" rows="5" required></textarea>
+                            <span class="error-message" id="messageError"></span>
+                        </div>
+                        
+                        <button type="submit" class="btn-primary">Envoyer le Message</button>
+                    </form>
+                    
+                    <div class="form-status" id="formStatus"></div>
+                </div>
+                
+                <div class="contact-info">
+                    <h3>Informations de Contact</h3>
+                    <div class="contact-item">
+                        <strong>Email:</strong>
+                        <a href="mailto:contact@iapour1000burkinabe.org">
+                            contact@iapour1000burkinabe.org
+                        </a>
+                    </div>
+                    
+                    <div class="contact-item">
+                        <strong>Réseaux Sociaux:</strong>
+                        <div class="social-links">
+                            <a href="#" class="social-link">Facebook</a>
+                            <a href="#" class="social-link">Twitter</a>
+                            <a href="#" class="social-link">LinkedIn</a>
+                            <a href="#" class="social-link">YouTube</a>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-item">
+                        <strong>Heures d'Ouverture:</strong>
+                        <p>Lundi - Vendredi: 9h00 - 17h00 (GMT)</p>
+                        <p>Samedi: Sessions de formation</p>
+                    </div>
+                    
+                    <div class="contact-item">
+                        <strong>Localisation:</strong>
+                        <p>Ouagadougou, Burkina Faso</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="main-footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>#IAPour1000Burkinabe</h3>
+                    <p>Démocratiser l'accès à l'intelligence artificielle au Burkina Faso</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Liens Rapides</h4>
+                    <ul>
+                        <li><a href="#home">Accueil</a></li>
+                        <li><a href="#training">Formation</a></li>
+                        <li><a href="#progress">Progrès</a></li>
+                        <li><a href="#videos">Vidéos</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Contact</h4>
+                    <p>contact@iapour1000burkinabe.org</p>
+                    <div class="social-links">
+                        <a href="#">Facebook</a>
+                        <a href="#">Twitter</a>
+                        <a href="#">LinkedIn</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 #IAPour1000Burkinabe. Tous droits réservés.</p>
+                <p><a href="admin/">Accès Admin</a></p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script src="js/main.js"></script>
+    <script src="js/progress-tracker.js"></script>
+    <script src="js/calendar.js"></script>
+    <script src="js/video-manager.js"></script>
+    <script src="js/contact-form.js"></script>
+</body>
+</html>
