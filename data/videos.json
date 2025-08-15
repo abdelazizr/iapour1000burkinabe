@@ -1,0 +1,110 @@
+[
+    {
+        "id": "dQw4w9WgXcQ",
+        "title": "Introduction aux Bases de l'Intelligence Artificielle",
+        "date": "2025-01-10",
+        "topic": "basics",
+        "duration": "1h 45min",
+        "views": 234,
+        "description": "Une introduction complète aux concepts fondamentaux de l'IA, parfaite pour les débutants.",
+        "instructor": "Dr. Aminata Traoré",
+        "thumbnail": "https://img.youtube.com/vi/dQw4w9WgXcQ/maxresdefault.jpg",
+        "tags": ["IA", "débutant", "introduction", "concepts"]
+    },
+    {
+        "id": "dQw4w9WgXcQ",
+        "title": "Applications Pratiques de l'IA dans l'Agriculture",
+        "date": "2025-01-15",
+        "topic": "applications",
+        "duration": "2h 10min",
+        "views": 189,
+        "description": "Découvrez comment l'IA transforme l'agriculture moderne au Burkina Faso.",
+        "instructor": "Ing. Boukary Ouédraogo",
+        "thumbnail": "https://img.youtube.com/vi/dQw4w9WgXcQ/maxresdefault.jpg",
+        "tags": ["agriculture", "applications", "pratique", "innovation"]
+    },
+    {
+        "id": "dQw4w9WgXcQ",
+        "title": "Éthique et IA Responsable",
+        "date": "2025-01-20",
+        "topic": "ethics",
+        "duration": "1h 30min",
+        "views": 156,
+        "description": "Les enjeux éthiques de l'intelligence artificielle et comment développer une IA responsable.",
+        "instructor": "Prof. Fatou Barro",
+        "thumbnail": "https://img.youtube.com/vi/dQw4w9WgXcQ/maxresdefault.jpg",
+        "tags": ["éthique", "responsabilité", "société", "valeurs"]
+    },
+    {
+        "id": "dQw4w9WgXcQ",
+        "title": "Outils d'IA Gratuits pour Débutants",
+        "date": "2024-12-28",
+        "topic": "tools",
+        "duration": "2h 25min",
+        "views": 312,
+        "description": "Présentation des meilleurs outils d'IA gratuits et accessibles pour commencer.",
+        "instructor": "Moussa Kaboré",
+        "thumbnail": "https://img.youtube.com/vi/dQw4w9WgXcQ/maxresdefault.jpg",
+        "tags": ["outils", "gratuit", "pratique", "débutant"]
+    },
+    {
+        "id": "dQw4w9WgXcQ",
+        "title": "Machine Learning Expliqué Simplement",
+        "date": "2024-12-15",
+        "topic": "basics",
+        "duration": "1h 55min",
+        "views": 278,
+        "description": "Comprendre le machine learning sans jargon technique complexe.",
+        "instructor": "Dr. Salif Sawadogo",
+        "thumbnail": "https://img.youtube.com/vi/dQw4w9WgXcQ/maxresdefault.jpg",
+        "tags": ["machine learning", "apprentissage", "algorithmes", "simple"]
+    },
+    {
+        "id": "dQw4w9WgXcQ",
+        "title": "IA et Entrepreneuriat en Afrique",
+        "date": "2024-12-08",
+        "topic": "applications",
+        "duration": "2h 05min",
+        "views": 201,
+        "description": "Comment créer une startup IA en Afrique : défis et opportunités.",
+        "instructor": "Aïcha Compaoré",
+        "thumbnail": "https://img.youtube.com/vi/dQw4w9WgXcQ/maxresdefault.jpg",
+        "tags": ["entrepreneuriat", "startup", "afrique", "business"]
+    },
+    {
+        "id": "dQw4w9WgXcQ",
+        "title": "Traitement du Langage Naturel (NLP)",
+        "date": "2024-11-30",
+        "topic": "basics",
+        "duration": "1h 40min",
+        "views": 167,
+        "description": "Introduction au traitement automatique du langage naturel et ses applications.",
+        "instructor": "Dr. Rasmané Ouédraogo",
+        "thumbnail": "https://img.youtube.com/vi/dQw4w9WgXcQ/maxresdefault.jpg",
+        "tags": ["NLP", "langage", "traitement", "automatique"]
+    },
+    {
+        "id": "dQw4w9WgXcQ",
+        "title": "IA dans l'Éducation : Révolution Pédagogique",
+        "date": "2024-11-22",
+        "topic": "applications",
+        "duration": "1h 50min",
+        "views": 143,
+        "description": "Comment l'IA transforme l'éducation et l'apprentissage personnalisé.",
+        "instructor": "Mme Mariam Zongo",
+        "thumbnail": "https://img.youtube.com/vi/dQw4w9WgXcQ/maxresdefault.jpg",
+        "tags": ["éducation", "apprentissage", "pédagogie", "personnalisation"]
+    },
+    {
+        "id": "dQw4w9WgXcQ",
+        "title": "Projet Pratique : Chatbot Simple",
+        "date": "2024-11-15",
+        "topic": "tools",
+        "duration": "2h 30min",
+        "views": 289,
+        "description": "Créer son premier chatbot étape par étape avec des outils gratuits.",
+        "instructor": "Abdoul Karim Sana",
+        "thumbnail": "https://img.youtube.com/vi/dQw4w9WgXcQ/maxresdefault.jpg",
+        "tags": ["chatbot", "projet", "pratique", "création"]
+    }
+]

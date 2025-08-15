@@ -2,8 +2,8 @@
 
 class VideoManager {
     constructor() {
-        this.videos = this.loadVideos();
-        this.filteredVideos = [...this.videos];
+        this.videos = [];
+        this.filteredVideos = [];
         this.currentPage = 1;
         this.videosPerPage = 9;
         this.elements = this.getElements();
@@ -12,14 +12,14 @@ class VideoManager {
             topic: '',
             date: ''
         };
-        this.init();
     }
     
     // Initialize video manager
-    init() {
+    async init() {
+        await this.loadVideos();
+        this.filteredVideos = [...this.videos];
         this.setupEventListeners();
         this.render();
-        
         console.log('🎥 Video Manager initialized');
     }
     
@@ -35,142 +35,16 @@ class VideoManager {
     }
     
     // Load videos data
-    loadVideos() {
+    async loadVideos() {
         try {
-            const stored = localStorage.getItem('iapour1000_videos');
-            if (stored) {
-                return JSON.parse(stored);
+            const response = await fetch('data/videos.json');
+            if (!response.ok) {
+                throw new Error(`HTTP error! status: ${response.status}`);
             }
+            this.videos = await response.json();
         } catch (error) {
             console.warn('Error loading videos data:', error);
-        }
-        
-        // Return default videos
-        return this.getDefaultVideos();
-    }
-    
-    // Get default video data
-    getDefaultVideos() {
-        return [
-            {
-                id: 'dQw4w9WgXcQ', // Placeholder YouTube ID
-                title: 'Introduction aux Bases de l\'Intelligence Artificielle',
-                date: '2025-01-10',
-                topic: 'basics',
-                duration: '1h 45min',
-                views: 234,
-                description: 'Une introduction complète aux concepts fondamentaux de l\'IA, parfaite pour les débutants.',
-                instructor: 'Dr. Aminata Traoré',
-                thumbnail: 'https://img.youtube.com/vi/dQw4w9WgXcQ/maxresdefault.jpg',
-                tags: ['IA', 'débutant', 'introduction', 'concepts']
-            },
-            {
-                id: 'dQw4w9WgXcQ',
-                title: 'Applications Pratiques de l\'IA dans l\'Agriculture',
-                date: '2025-01-15',
-                topic: 'applications',
-                duration: '2h 10min',
-                views: 189,
-                description: 'Découvrez comment l\'IA transforme l\'agriculture moderne au Burkina Faso.',
-                instructor: 'Ing. Boukary Ouédraogo',
-                thumbnail: 'https://img.youtube.com/vi/dQw4w9WgXcQ/maxresdefault.jpg',
-                tags: ['agriculture', 'applications', 'pratique', 'innovation']
-            },
-            {
-                id: 'dQw4w9WgXcQ',
-                title: 'Éthique et IA Responsable',
-                date: '2025-01-20',
-                topic: 'ethics',
-                duration: '1h 30min',
-                views: 156,
-                description: 'Les enjeux éthiques de l\'intelligence artificielle et comment développer une IA responsable.',
-                instructor: 'Prof. Fatou Barro',
-                thumbnail: 'https://img.youtube.com/vi/dQw4w9WgXcQ/maxresdefault.jpg',
-                tags: ['éthique', 'responsabilité', 'société', 'valeurs']
-            },
-            {
-                id: 'dQw4w9WgXcQ',
-                title: 'Outils d\'IA Gratuits pour Débutants',
-                date: '2024-12-28',
-                topic: 'tools',
-                duration: '2h 25min',
-                views: 312,
-                description: 'Présentation des meilleurs outils d\'IA gratuits et accessibles pour commencer.',
-                instructor: 'Moussa Kaboré',
-                thumbnail: 'https://img.youtube.com/vi/dQw4w9WgXcQ/maxresdefault.jpg',
-                tags: ['outils', 'gratuit', 'pratique', 'débutant']
-            },
-            {
-                id: 'dQw4w9WgXcQ',
-                title: 'Machine Learning Expliqué Simplement',
-                date: '2024-12-15',
-                topic: 'basics',
-                duration: '1h 55min',
-                views: 278,
-                description: 'Comprendre le machine learning sans jargon technique complexe.',
-                instructor: 'Dr. Salif Sawadogo',
-                thumbnail: 'https://img.youtube.com/vi/dQw4w9WgXcQ/maxresdefault.jpg',
-                tags: ['machine learning', 'apprentissage', 'algorithmes', 'simple']
-            },
-            {
-                id: 'dQw4w9WgXcQ',
-                title: 'IA et Entrepreneuriat en Afrique',
-                date: '2024-12-08',
-                topic: 'applications',
-                duration: '2h 05min',
-                views: 201,
-                description: 'Comment créer une startup IA en Afrique : défis et opportunités.',
-                instructor: 'Aïcha Compaoré',
-                thumbnail: 'https://img.youtube.com/vi/dQw4w9WgXcQ/maxresdefault.jpg',
-                tags: ['entrepreneuriat', 'startup', 'afrique', 'business']
-            },
-            {
-                id: 'dQw4w9WgXcQ',
-                title: 'Traitement du Langage Naturel (NLP)',
-                date: '2024-11-30',
-                topic: 'basics',
-                duration: '1h 40min',
-                views: 167,
-                description: 'Introduction au traitement automatique du langage naturel et ses applications.',
-                instructor: 'Dr. Rasmané Ouédraogo',
-                thumbnail: 'https://img.youtube.com/vi/dQw4w9WgXcQ/maxresdefault.jpg',
-                tags: ['NLP', 'langage', 'traitement', 'automatique']
-            },
-            {
-                id: 'dQw4w9WgXcQ',
-                title: 'IA dans l\'Éducation : Révolution Pédagogique',
-                date: '2024-11-22',
-                topic: 'applications',
-                duration: '1h 50min',
-                views: 143,
-                description: 'Comment l\'IA transforme l\'éducation et l\'apprentissage personnalisé.',
-                instructor: 'Mme Mariam Zongo',
-                thumbnail: 'https://img.youtube.com/vi/dQw4w9WgXcQ/maxresdefault.jpg',
-                tags: ['éducation', 'apprentissage', 'pédagogie', 'personnalisation']
-            },
-            {
-                id: 'dQw4w9WgXcQ',
-                title: 'Projet Pratique : Chatbot Simple',
-                date: '2024-11-15',
-                topic: 'tools',
-                duration: '2h 30min',
-                views: 289,
-                description: 'Créer son premier chatbot étape par étape avec des outils gratuits.',
-                instructor: 'Abdoul Karim Sana',
-                thumbnail: 'https://img.youtube.com/vi/dQw4w9WgXcQ/maxresdefault.jpg',
-                tags: ['chatbot', 'projet', 'pratique', 'création']
-            }
-        ];
-    }
-    
-    // Save videos to localStorage
-    saveVideos() {
-        try {
-            localStorage.setItem('iapour1000_videos', JSON.stringify(this.videos));
-            return true;
-        } catch (error) {
-            console.error('Error saving videos:', error);
-            return false;
+            this.videos = [];
         }
     }
     
@@ -431,10 +305,6 @@ class VideoManager {
     
     // Track video click for analytics
     trackVideoClick(video) {
-        // Update view count locally
-        video.views++;
-        this.saveVideos();
-        
         // Track with analytics if available
         if (typeof gtag !== 'undefined') {
             gtag('event', 'video_play', {
@@ -491,107 +361,10 @@ class VideoManager {
             timeout = setTimeout(later, wait);
         };
     }
-    
-    // Add new video
-    addVideo(videoData) {
-        const video = {
-            id: videoData.id,
-            title: videoData.title,
-            date: videoData.date || new Date().toISOString().split('T')[0],
-            topic: videoData.topic || 'basics',
-            duration: videoData.duration || '1h 30min',
-            views: videoData.views || 0,
-            description: videoData.description || '',
-            instructor: videoData.instructor || 'Équipe #IAPour1000Burkinabe',
-            thumbnail: videoData.thumbnail || `https://img.youtube.com/vi/${videoData.id}/maxresdefault.jpg`,
-            tags: videoData.tags || []
-        };
-        
-        this.videos.unshift(video); // Add to beginning
-        this.saveVideos();
-        this.applyFilters();
-        
-        return video;
-    }
-    
-    // Remove video
-    removeVideo(videoId) {
-        const index = this.videos.findIndex(v => v.id === videoId);
-        if (index >= 0) {
-            this.videos.splice(index, 1);
-            this.saveVideos();
-            this.applyFilters();
-            return true;
-        }
-        return false;
-    }
-    
-    // Get video statistics
-    getStatistics() {
-        const totalViews = this.videos.reduce((sum, v) => sum + v.views, 0);
-        const topicCounts = {};
-        
-        this.videos.forEach(video => {
-            topicCounts[video.topic] = (topicCounts[video.topic] || 0) + 1;
-        });
-        
-        return {
-            totalVideos: this.videos.length,
-            totalViews: totalViews,
-            averageViews: Math.round(totalViews / this.videos.length),
-            topicDistribution: topicCounts,
-            mostPopular: this.videos.reduce((prev, current) => 
-                (prev.views > current.views) ? prev : current
-            )
-        };
-    }
-    
-    // Search videos by query
-    searchVideos(query) {
-        this.filters.search = query.toLowerCase();
-        if (this.elements.videoSearch) {
-            this.elements.videoSearch.value = query;
-        }
-        this.applyFilters();
-    }
-    
-    // Export videos data
-    exportVideos() {
-        const dataStr = JSON.stringify(this.videos, null, 2);
-        const dataBlob = new Blob([dataStr], { type: 'application/json' });
-        const url = URL.createObjectURL(dataBlob);
-        
-        const link = document.createElement('a');
-        link.href = url;
-        link.download = `iapour1000_videos_${new Date().toISOString().split('T')[0]}.json`;
-        document.body.appendChild(link);
-        link.click();
-        document.body.removeChild(link);
-        
-        URL.revokeObjectURL(url);
-    }
-    
-    // Import videos data
-    importVideos(jsonData) {
-        try {
-            const importedVideos = JSON.parse(jsonData);
-            if (Array.isArray(importedVideos)) {
-                this.videos = importedVideos;
-                this.saveVideos();
-                this.applyFilters();
-                return true;
-            }
-        } catch (error) {
-            console.error('Error importing videos:', error);
-        }
-        return false;
-    }
 }
 
 // Initialize video manager when DOM is ready
 document.addEventListener('DOMContentLoaded', function() {
-    window.videoManager = new VideoManager();
+    const videoManager = new VideoManager();
+    videoManager.init();
 });
-
-// Export for use in admin panel
-window.VideoManager = VideoManager;

@@ -1,0 +1,42 @@
+{
+    "totalTrained": 350,
+    "goal": 1000,
+    "sessions": [
+        {
+            "id": "session_001",
+            "date": "2025-01-10",
+            "topic": "Introduction à l'IA",
+            "participants": 25,
+            "duration": 120,
+            "completed": true
+        },
+        {
+            "id": "session_002",
+            "date": "2025-01-15",
+            "topic": "Applications de l'IA",
+            "participants": 18,
+            "duration": 120,
+            "completed": true
+        },
+        {
+            "id": "session_003",
+            "date": "2025-01-20",
+            "topic": "Éthique de l'IA",
+            "participants": 22,
+            "duration": 90,
+            "completed": true
+        }
+    ],
+    "statistics": {
+        "averageAttendance": 15,
+        "completionRate": 92,
+        "totalSessions": 24
+    },
+    "milestones": [
+        { "count": 100, "reached": true, "date": "2024-11-15" },
+        { "count": 250, "reached": true, "date": "2024-12-20" },
+        { "count": 500, "reached": false, "date": null },
+        { "count": 750, "reached": false, "date": null },
+        { "count": 1000, "reached": false, "date": null }
+    ]
+}
