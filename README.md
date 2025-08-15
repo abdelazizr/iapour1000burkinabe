@@ -22,7 +22,7 @@ Démocratiser l'accès à l'IA en formant 1000 citoyens burkinabè aux concepts 
 
 1. **Cloner ou télécharger** le projet
 2. **Ouvrir** `index.html` dans un navigateur web
-3. **Accéder à l'admin** via `/admin/` (mot de passe: `iapour1000admin2025`)
+3. **Accéder à l'admin** via `/admin/` (mot de passe: ``)
 
 ## 📁 Structure du Projet
 
@@ -139,7 +139,7 @@ await emailjs.send("YOUR_SERVICE_ID", "YOUR_TEMPLATE_ID", formData);
 
 ### Accès
 - URL: `/admin/`
-- Mot de passe par défaut: `iapour1000admin2025`
+- Mot de passe par défaut: ``
 
 ### Fonctionnalités Admin
 - **Progression**: Mise à jour des compteurs
